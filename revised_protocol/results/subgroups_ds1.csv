@@ -1,0 +1,6 @@
+subgroup,n,positive_rate_pct,accuracy,sensitivity,specificity
+gender_GENDER_0,488,43.65,0.8893,0.8638,0.9091
+gender_GENDER_1,512,37.89,0.916,0.9021,0.9245
+age_30_49,372,39.52,0.9059,0.8912,0.9156
+age_50_64,259,40.54,0.9228,0.9238,0.9221
+age_65_plus,369,42.01,0.8862,0.8452,0.9159

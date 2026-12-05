@@ -1,0 +1,9 @@
+{
+  "dataset": "ds1",
+  "background": "500-sample stratified train subset -> 100 k-means centers",
+  "shap_nsamples": 4096,
+  "n_shap_instances": 100,
+  "lime_num_samples": 5000,
+  "lime_repeats": 20,
+  "n_lime_representative_instances": 20
+}

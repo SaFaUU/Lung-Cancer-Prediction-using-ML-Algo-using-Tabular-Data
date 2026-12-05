@@ -1,0 +1,6 @@
+model,TN,FP,FN,TP
+single_LR1,504,89,39,368
+hard,544,49,47,360
+weighted,544,49,47,360
+soft,543,50,48,359
+stacking,544,49,48,359

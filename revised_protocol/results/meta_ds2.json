@@ -1,0 +1,24 @@
+{
+  "dataset": "ds2",
+  "top3_members": [
+    "SVC1",
+    "NB-G",
+    "CB_200_6_0.05"
+  ],
+  "member_inner_cv_auc": [
+    0.5157,
+    0.5119,
+    0.5111
+  ],
+  "weighted_voting_weights": [
+    0.335169,
+    0.332678,
+    0.332152
+  ],
+  "best_single_model": "SVC1",
+  "top_ensemble_by_test_auc": "stacking",
+  "n_outer_folds": 15,
+  "test_set_size": 3915,
+  "train_set_size": 15656,
+  "gender_values_raw": "['F', 'M']"
+}

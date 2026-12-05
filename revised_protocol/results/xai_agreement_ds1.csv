@@ -1,0 +1,6 @@
+model,spearman_global,kendall_global,mean_spearman_per_instance
+single_LR1,0.9544,0.8874,0.9041
+hard,0.8456,0.6912,0.6569
+weighted,0.8333,0.6618,0.6569
+soft,0.8309,0.6618,0.6739
+stacking,0.8505,0.6765,0.7018

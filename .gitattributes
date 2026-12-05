@@ -1,0 +1,7 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Keep data files byte-exact so SHA-256 checksums stay verifiable after clone/checkout
+*.csv -text
+*.npz -text
+

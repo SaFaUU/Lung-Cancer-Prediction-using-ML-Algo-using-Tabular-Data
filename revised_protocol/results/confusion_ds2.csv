@@ -1,0 +1,6 @@
+model,TN,FP,FN,TP
+single_SVC1,11,501,79,3324
+hard,10,502,68,3335
+weighted,10,502,68,3335
+soft,7,505,68,3335
+stacking,0,512,0,3403

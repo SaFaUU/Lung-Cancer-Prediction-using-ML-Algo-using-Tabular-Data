@@ -1,0 +1,6 @@
+model,spearman_global,kendall_global,mean_spearman_per_instance
+single_SVC1,-0.3964,-0.3333,0.4117
+hard,-0.225,-0.1429,0.4724
+weighted,-0.1607,-0.0857,0.4724
+soft,-0.375,-0.2381,0.3664
+stacking,-0.4,-0.2952,0.2613

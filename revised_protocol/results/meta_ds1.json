@@ -1,0 +1,24 @@
+{
+  "dataset": "ds1",
+  "top3_members": [
+    "CB_200_6_0.05",
+    "RF3",
+    "XGB_200_6_0.05"
+  ],
+  "member_inner_cv_auc": [
+    0.9254,
+    0.9252,
+    0.9235
+  ],
+  "weighted_voting_weights": [
+    0.333579,
+    0.333516,
+    0.332905
+  ],
+  "best_single_model": "LR1",
+  "top_ensemble_by_test_auc": "stacking",
+  "n_outer_folds": 15,
+  "test_set_size": 1000,
+  "train_set_size": 4000,
+  "gender_values_raw": "['0', '1']"
+}

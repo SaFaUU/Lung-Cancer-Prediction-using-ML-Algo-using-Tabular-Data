@@ -1,0 +1,5 @@
+ensemble,accuracy_mean,accuracy_std,f1_mean,f1_std,roc_auc_mean,roc_auc_std,average_precision_mean,average_precision_std
+hard,0.905,0.0093,0.8851,0.011,0.9179,0.0081,0.8549,0.0136
+weighted,0.905,0.0093,0.8851,0.011,0.9179,0.0081,0.8549,0.0136
+soft,0.9079,0.0085,0.8881,0.0098,0.9244,0.01,0.8871,0.0144
+stacking,0.9105,0.0079,0.8895,0.01,0.9237,0.0097,0.8869,0.0152

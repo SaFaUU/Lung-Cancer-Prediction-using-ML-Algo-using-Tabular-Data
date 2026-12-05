@@ -1,0 +1,5 @@
+comparison,test_auc_ensemble,test_auc_single,auc_diff,bootstrap_ci95_lo,bootstrap_ci95_hi,p_instance_bootstrap,mcnemar_p_testset
+hard vs LR1,0.9108,0.9254,-0.0146,-0.0261,-0.0033,0.011,3.496476719266895e-11
+weighted vs LR1,0.9108,0.9254,-0.0146,-0.0263,-0.0026,0.011,3.496476719266895e-11
+soft vs LR1,0.9187,0.9254,-0.0067,-0.0147,0.0015,0.046,3.496476719266895e-11
+stacking vs LR1,0.9192,0.9254,-0.0062,-0.0135,0.0009,0.047,5.910882894255564e-12
